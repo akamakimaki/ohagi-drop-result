@@ -38,7 +38,7 @@ app.get("/share", (req, res) => {
         content="おはぎDROPで ${score.toLocaleString()}点！">
 
   <meta property="og:description"
-        content="🍃「腹いっぱいだァ…」">
+        content="腹いっぱいだァ…">
 
   <meta property="og:type"
         content="website">
@@ -118,7 +118,7 @@ app.get("/ogp.png", async (req, res) => {
           font-weight="700"
           fill="#ffffff"
         >
-          🍃「腹いっぱいだァ…」
+          腹いっぱいだァ…
         </text>
 
       </svg>
